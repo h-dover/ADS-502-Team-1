@@ -15,7 +15,7 @@ Airlines compete strongly on customer experience, and satisfied passengers are m
 | Name | Role |
 |---|---|
 | Abhisek Barik | Model building, tuning and evaluation; visualizations |
-| *Team member* | *Role* |
+| Heather Dover | Exploratory Data Analysis |
 | *Team member* | *Role* |
 
 ## Data
