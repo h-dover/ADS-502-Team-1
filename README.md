@@ -16,7 +16,7 @@ Airlines compete strongly on customer experience, and satisfied passengers are m
 |---|---|
 | Abhisek Barik | Model building, tuning and evaluation; visualizations |
 | Heather Dover | Exploratory Data Analysis, report writing (section 4), presentation (slides 5-8) |
-| Ikra Jama | Dataset description, data cleaning and preprocessing, data visualization, and presentation development |
+| Ikra Jama | Dataset description, outline development, data cleaning and preprocessing, data visualization, and presentation development |
 | Kassandra Munoz | Data mining methodology, classification model descriptions, model evaluation and interpretation, report writing (Sections 5 and 6), and notebook documentation |
 
 ## Data
