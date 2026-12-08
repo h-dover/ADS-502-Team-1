@@ -50,7 +50,7 @@ Notebooks from the other project sections (data cleaning, exploratory data analy
 - **Preprocessing:** the row index and `id` columns removed, categorical variables encoded, 310 missing arrival delays in the training set (83 in the test set) filled with the training median.
 - **Baseline:** always predict "neutral or dissatisfied" (56.1% accuracy).
 - **Models:** Logistic Regression, Decision Tree, Random Forest and Gradient Boosting (`HistGradientBoostingClassifier`).
-- **Tuning:** grid search with 5-fold stratified cross-validation on the training set, using the F1-score.
+- **Tuning:** grid search with 3-fold stratified cross-validation on the training set, using the F1-score.
 - **Evaluation:** accuracy, precision, recall, F1-score and ROC-AUC on the separate test set, confusion matrices, ROC curves and a training vs. test accuracy check for overfitting.
 - **Key factors:** permutation importance, random forest feature importance and logistic regression coefficients.
 
